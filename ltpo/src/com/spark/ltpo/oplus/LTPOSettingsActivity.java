@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.crdroid.ltpo.oplus;
+package com.spark.ltpo.oplus;
 
 import android.app.Activity;
 import android.app.AlertDialog;
